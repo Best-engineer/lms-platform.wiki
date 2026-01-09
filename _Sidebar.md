@@ -1,4 +1,4 @@
-* [Home]()
+* [Home](https://github.com/Best-engineer/lms-platform/wiki)
 * Team
   - [Team Rule]()
 * Planning
