@@ -1,4 +1,4 @@
-* [Home](https://github.com/codestates/im36project10/wiki)
+* [Home]()
 * Team
   - [Team Rule]()
 * Planning
