@@ -1,6 +1,6 @@
 * [Home](https://github.com/codestates/im36project10/wiki)
 * Team
-  - [Team Rule]
+  - [Team Rule]()
 * Planning
   - [Timeline](https://github.com/codestates/GetFuel/wiki/Timeline)
   - [Requirements](https://github.com/codestates/GetFuel/wiki/Requirements)
